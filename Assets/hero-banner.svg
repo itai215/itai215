@@ -78,10 +78,10 @@
       <text x="239" y="25" text-anchor="middle" class="mono" font-size="12" font-weight="500" fill="#58a6ff">@itai215</text>
 
       <text x="0" y="66" class="sans" font-size="14.5" fill="#8b949e">
-        Developer focused on <tspan fill="#e6edf3" font-weight="600">Python</tspan>, <tspan fill="#e6edf3" font-weight="600">Discord bots</tspan>, and
+        I write <tspan fill="#e6edf3" font-weight="600">Python</tspan>, build <tspan fill="#e6edf3" font-weight="600">Discord bots</tspan>, and
       </text>
       <text x="0" y="88" class="sans" font-size="14.5" fill="#8b949e">
-        indie game development in <tspan fill="#e6edf3" font-weight="600">Godot</tspan> &amp; <tspan fill="#e6edf3" font-weight="600">Roblox</tspan>.
+        make games in <tspan fill="#e6edf3" font-weight="600">Godot</tspan> &amp; <tspan fill="#e6edf3" font-weight="600">Roblox</tspan>.
       </text>
 
       <!-- Clean GitHub-style metadata pills -->
